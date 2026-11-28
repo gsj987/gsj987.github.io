@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>阅读笔记 - 2026-11-28</title>
+<meta name="author" content="gsj987" />
+<meta name="generator" content="Org Mode" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap"/>
+  <link rel="stylesheet" href="/assets/style.css" type="text/css"/>
+</head>
+<body class="page-reading-notes-detail">
+<div id="preamble" class="status">
+
+<div class="ally-nav">
+  <a href="#content">跳到主要内容</a>
+</div>
+ <nav>
+  <ul>
+    <li><a href="/index.html">首页</a></li>
+    <li><a aria-current="page" href="/reading-notes/index.html">阅读笔记</a></li>
+    <li><a href="/about.html">关于</a></li>
+    <li><a href="/rss.xml">订阅 RSS</a></li>
+    <li><a href="https://github.com/gsj987/">GitHub</a></li>
+  </ul>
+</nav>
+</div>
+<section id="content" class="content">
+<h1 class="title">阅读笔记 - 2026-11-28</h1>
+<div id="outline-container-org3a30710" class="outline-2">
+<h2 id="org3a30710"><span id="read-item-1" class="read-anchor" aria-hidden="true"></span> DoltHub</h2>
+<div class="outline-text-2" id="text-org3a30710">
+<p class="read-link"><a href="https://www.dolthub.com/" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：www.dolthub.com">原文（dolthub.com）</a></p>
+</div>
+<div id="outline-container-orgec08ab5" class="outline-3">
+<h3 id="orgec08ab5">要点</h3>
+<div class="outline-text-3" id="text-orgec08ab5">
+<ul class="org-ul">
+<li>主打 git 式数据库管理的关系型数据库，目标定位是 database for agent</li>
+<li>兼容 mysql 协议，支持标准 sql 操作</li>
+<li>schema 和数据都支持版本操作，合并和冲突解决</li>
+<li>基于 prolly tree 实现增量数据存储，创建分支无需全量复制数据</li>
+<li>提供官方 mcp</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org72135d3" class="outline-3">
+<h3 id="org72135d3">我的观点</h3>
+<div class="outline-text-3" id="text-org72135d3">
+<ul class="org-ul">
+<li>价值：能够快速的拆分数据库数据，值得研究。但想不到什么数据场景需要这种能力。就业务场景而言，数据库和数据一定要保持稳定。对于数据清洗类型的任务，文档型数据库可能更合适。暂时想不出用途。</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="outline-container-orgec6552c" class="outline-2">
+<h2 id="orgec6552c"><span id="read-item-2" class="read-anchor" aria-hidden="true"></span> ankurCES/uconsole-cybertui: TUI + companion web UI for managing a uconsole-style cyberdeck: aud…</h2>
+<div class="outline-text-2" id="text-orgec6552c">
+<p class="read-link"><a href="https://github.com/ankurCES/uconsole-cybertui" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：github.com">原文（github.com）</a></p>
+</div>
+<div id="outline-container-orgc7b9f36" class="outline-3">
+<h3 id="orgc7b9f36">要点</h3>
+<div class="outline-text-3" id="text-orgc7b9f36">
+<ul class="org-ul">
+<li>面向 uconcole 的 tui + web ui 控制中心，基于 rust 和 ratatui 开发</li>
+<li>内置一系列工具，支持对蓝牙、网络、音频、进程控制，都有统一的 tui</li>
+<li>底层通过封装 cli 来提供 linux 功能，并提供统一的异步状态管理</li>
+<li>内置 pty 管理</li>
+<li>提供 http api ， websocket 和 web ui 来管理</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgc2f04a0" class="outline-3">
+<h3 id="orgc2f04a0">我的观点</h3>
+<div class="outline-text-3" id="text-orgc2f04a0">
+<ul class="org-ul">
+<li>价值：可能是一个有趣的开箱即用的 tui ，但其实现复杂度有点高，对各种二层 tui 做了封装，还实现了一套 web api 。真面向 agent 应用的话， ssh command 可能就能实现了。</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="outline-container-org2884c18" class="outline-2">
+<h2 id="org2884c18"><span id="read-item-3" class="read-anchor" aria-hidden="true"></span> AI 时代的组织模式：用纯文本组织你的生活，然后自动化 |谢姆·辛琴科 &mdash; Org Mode in the AI Era: Organize Your Life in Plain Tex…</h2>
+<div class="outline-text-2" id="text-org2884c18">
+<p class="read-link"><a href="https://semyonsinchenko.github.io/ssinchenko/post/emacs-as-an-assistant/" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：semyonsinchenko.github.io">原文（semyonsinchenko.github.io）</a></p>
+</div>
+<div id="outline-container-orgf47bbc6" class="outline-3">
+<h3 id="orgf47bbc6">要点</h3>
+<div class="outline-text-3" id="text-orgf47bbc6">
+<ul class="org-ul">
+<li>作者认为 org mode 能完成大部分的个人知识和任务管理的纯文本写作模式，因为他开箱即用。而同等方式去维护一个 md 不得不再引入一套规范，这个维护难度远大于 md 的易用性</li>
+<li>作者使用 llm 直接写 org mode 文件，并在一个 dock 中运行一个 headless 的 emacs 来执行脚本控制这些 org 文件。处理任务，检查格式，同步内容，构建图谱等。 llm 负责是对输入内容做规范化处理，变成 org 能处理的状态。</li>
+<li>作者自己做了一个括号匹配脚本，因为 agent 的数括号能力一直不行。</li>
+<li>使用 emacs + org 的原因主要是， it just work ，比自己再从头开发一套容易的多。</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orge162a96" class="outline-3">
+<h3 id="orge162a96">我的观点</h3>
+<div class="outline-text-3" id="text-orge162a96">
+<p>
+我自己纠结过 ai 时代用 org mode 还有没有价值。作者从他的角度给了一个回答，就是对个人来说， org 的开箱即用且纯文本，能帮助解决很多问题。
+</p>
+
+<p>
+但作者还是没回答另一个问题， ai 时代再构建第二大脑还有价值吗？因为 llm 已经是一个非常强的第二大脑了。作者自动化构建 Org-roam 的做法，在某种程度上可能两头落空：既没有充分利用 AI 的即时认知能力，也没有保留传统笔记方法的认知训练价值。我们还是应该利用 org + ai ，看如何更短的面向产出，或者构建足够强健的第一大脑。
+</p>
+
+<p>
+如果我来做这个功能，我可能是让 ai 辅助我发现某种话题的关联，但还是需要我自己来处理和确认。比如我设定的任务是每周出一篇公众号文，那 ai 每天给我3个话题，让我推动选题，推动研究，推动编写和润色，可以 ai 结合知识库来做，但这个过程都是经由人的创造来完成，且面向最终产物。
+</p>
+
+<p>
+也就是说 事务自动化 -&gt; 主动认知辅助 -&gt; 目标驱动的认知生产 。
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-org1842a8c" class="outline-2">
+<h2 id="org1842a8c"><span id="read-item-4" class="read-anchor" aria-hidden="true"></span> Celorga for Org mode users</h2>
+<div class="outline-text-2" id="text-org1842a8c">
+<p class="read-link"><a href="https://celorga.io/celorga-vs-org-mode.html" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：celorga.io">原文（celorga.io）</a></p>
+</div>
+<div id="outline-container-org430866d" class="outline-3">
+<h3 id="org430866d">要点</h3>
+<div class="outline-text-3" id="text-org430866d">
+<ul class="org-ul">
+<li>一个 org mode 的原生客户端，能直接通过 ui 控制 org mode 文件内容</li>
+<li>提供了一系列 api 让 mcp 或其他 ai 工具来调用</li>
+<li>他让 todo 成为一个 agent 可以接管的单位而不是整个文件，可以指定 agent 工具对某一个 todo 项目执行周期性任务，并可以通过 org mode 的状态与人类进行交互</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org6cbe17a" class="outline-3">
+<h3 id="org6cbe17a">我的观点</h3>
+<div class="outline-text-3" id="text-org6cbe17a">
+<ul class="org-ul">
+<li>价值：是个有意思的项目，尝试把 org mode 作为 agent 和人就具体任务的交互中介，结合上面文章的想法，这个工具可能可以成为某种面向目标推进知识输出任务，且结合人与 ai 的知识生产工具。</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="outline-container-orgdd9ee9f" class="outline-2">
+<h2 id="orgdd9ee9f"><span id="read-item-5" class="read-anchor" aria-hidden="true"></span> cnglen/windancer: emacs org-mode toolkit</h2>
+<div class="outline-text-2" id="text-orgdd9ee9f">
+<p class="read-link"><a href="https://github.com/cnglen/windancer" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：github.com">原文（github.com）</a></p>
+</div>
+<div id="outline-container-org41f0907" class="outline-3">
+<h3 id="org41f0907">要点</h3>
+<div class="outline-text-3" id="text-org41f0907">
+<ul class="org-ul">
+<li>基于 rust 的 org parser ，不依赖 emacs 或者 elisp，单二进制文件，方便部署使用。目前语法未全覆盖</li>
+<li>能支持 org 转 html 从而实现 ssg 构建站点，支持 toml 配置</li>
+<li>未来支持关键词搜索和 org-roam 命令。</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org7efc4ef" class="outline-3">
+<h3 id="org7efc4ef">我的观点</h3>
+<div class="outline-text-3" id="text-org7efc4ef">
+<ul class="org-ul">
+<li>价值：可以作为更轻量的 ci 部件。</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<div id="postamble" class="status">
+<p class="copyright">© [2019-2026] [<a href="https://x.com/gsj987" target="_blank" rel="noopener noreferrer">gsj987</a>]</p>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C71VVP1YSV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-C71VVP1YSV');
+</script>
+</div>
+</body>
+</html>

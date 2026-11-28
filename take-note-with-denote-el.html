@@ -139,7 +139,7 @@ denote 支持 org-mode, txt, markdown 三种格式，并用一套文件名生成
 <div class="outline-text-3" id="text-orgf580c60">
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(use-package denote
+<code class="language-lisp"><code>(use-package denote
   :config
   ;;; 我使用 icloud 做多设备同步
   (setq denote-directory (expand-file-name "roam/" org-base-path-icloud)        
@@ -152,7 +152,7 @@ denote 支持 org-mode, txt, markdown 三种格式，并用一套文件名生成
         denote-note-home (expand-file-name "pages/" denote-directory)
         )
   )
-</code></pre>
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -161,7 +161,7 @@ denote 支持 org-mode, txt, markdown 三种格式，并用一套文件名生成
 <div class="outline-text-3" id="text-org1496b8b">
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">;;; 根据日期创建或打开一篇 journal
+<code class="language-lisp"><code>;;; 根据日期创建或打开一篇 journal
 (defun my-denote-journal-with-date (date)
   "Create an entry tagged 'journal' and the other 'keywords' with the date as its title, there will be only one entry per day."
   ;;; 如果没传日期，则使用日历选择一个日期创建
@@ -186,7 +186,7 @@ denote 支持 org-mode, txt, markdown 三种格式，并用一套文件名生成
   (interactive)
   (my-denote-journal-with-date
    (format-time-string "%Y-%m-%dT00:00:00")))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -198,7 +198,7 @@ denote 支持 org-mode, txt, markdown 三种格式，并用一套文件名生成
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my-denote-split-org-subtree-to-journal()
+<code class="language-lisp"><code>(defun my-denote-split-org-subtree-to-journal()
   "Refile the org subtree as a node of the journal"
   (interactive)
 
@@ -208,7 +208,7 @@ denote 支持 org-mode, txt, markdown 三种格式，并用一套文件名生成
   (end-of-buffer)
   (org-return)
   (org-yank))
-</code></pre>
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -217,13 +217,13 @@ denote 支持 org-mode, txt, markdown 三种格式，并用一套文件名生成
 <div class="outline-text-3" id="text-org71263d2">
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my-denote-note ()
+<code class="language-lisp"><code>(defun my-denote-note ()
    "Create a note to pages, need to provide a title and tag"
   (interactive)
   (let ((denote-prompts '(title keywords))
         (denote-directory denote-note-home))
     (call-interactively #'denote-open-or-create)))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -236,7 +236,7 @@ denote 支持 org-mode, txt, markdown 三种格式，并用一套文件名生成
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my-capture-denote-note()
+<code class="language-lisp"><code>(defun my-capture-denote-note()
   "Capture a note to pages"
   (interactive)
   (let ((denote-directory denote-note-home))
@@ -252,7 +252,7 @@ denote 支持 org-mode, txt, markdown 三种格式，并用一套文件名生成
                  :immediate-finish nil
                  :kill-buffer t
                  :jump-to-captured t)))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -260,7 +260,7 @@ denote 支持 org-mode, txt, markdown 三种格式，并用一套文件名生成
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my-denote-split-org-subtree-to-note ()
+<code class="language-lisp"><code>(defun my-denote-split-org-subtree-to-note ()
   "Create new Denote note as an Org file using current Org subtree."
   (interactive)
   (let* ((keywords (denote--keywords-prompt))
@@ -282,7 +282,7 @@ denote 支持 org-mode, txt, markdown 三种格式，并用一套文件名生成
         (setq path (buffer-file-name)))
       (denote-link path))
     ))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -300,12 +300,12 @@ denote 支持 org-mode, txt, markdown 三种格式，并用一套文件名生成
 
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my-denote-link-or-create-note()
+<code class="language-lisp"><code>(defun my-denote-link-or-create-note()
   "Link or create a note"
   (interactive)
   (let ((denote-directory denote-note-home))
     (call-interactively #'denote-link-or-create)))
-</code></pre>
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -318,10 +318,10 @@ denote 没有提供搜索的功能，我直接复用 counsel-rg 的方法来实�
 
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my-search-denote-rg(&amp;optional INITIAL_INPUT)
+<code class="language-lisp"><code>(defun my-search-denote-rg(&amp;optional INITIAL_INPUT)
   (interactive)
   (counsel-rg INITIAL_INPUT denote-directory " -g*.{org,md}"))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>

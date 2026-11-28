@@ -99,7 +99,7 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my/denote-convert-note-to-blog-post ()
+<code class="language-lisp"><code>(defun my/denote-convert-note-to-blog-post ()
   "把当前 denote buffer 变成 blog 文件"
   (interactive)
   (my/org-add-file-tag "blog")
@@ -108,7 +108,7 @@
       (my/insert-blog-export-file-name))    
   (let ((denote-rename-confirmations nil))
     (denote-rename-file-using-front-matter buffer-file-name)))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -125,7 +125,7 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my/denote-publish-blog-post ()
+<code class="language-lisp"><code>(defun my/denote-publish-blog-post ()
   "把当前 denote 文件标记为发布的 blog 文件"
   (interactive)
   (if (seq-empty-p (org-collect-keywords '("SUMMARY")))
@@ -134,7 +134,7 @@
   (my/org-remove-file-tag "draft")
   (let ((denote-rename-confirmations nil))
     (denote-rename-file-using-front-matter buffer-file-name)))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -150,7 +150,7 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my/generate-org-publish-project-alist ()
+<code class="language-lisp"><code>(defun my/generate-org-publish-project-alist ()
   "Generate `org-publish-project-alist` dynamically for org files with the `blog` tag."
   (let* ((denote-directory denote-note-home)
          (my-blog-files (denote-directory-files "_blog.*\\.org")))
@@ -177,7 +177,7 @@
   (let ((org-publish-project-alist (my/generate-org-publish-project-alist)))
     (org-publish "blog" t))
   )
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -201,7 +201,7 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my/insert-blog-export-file-name ()
+<code class="language-lisp"><code>(defun my/insert-blog-export-file-name ()
     "使用 `denote-retrieve-title-value' 来生成 export-file-name，用来去除 keyword 或时间这类内容"
     (save-excursion
       (goto-char 0)
@@ -211,7 +211,7 @@
                "\n#+export_file_name: %s"
                (denote-sluggify-title
                 (denote-retrieve-title-value buffer-file-name 'org))))))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -223,13 +223,13 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my/get-denote-export-file-name (path)
+<code class="language-lisp"><code>(defun my/get-denote-export-file-name (path)
   "generate the export file name by a given path"
   (let ((export-file-name (my/org-file-find-keyword path "EXPORT_FILE_NAME")))
     (or export-file-name (denote-sluggify-title
                                       (denote-retrieve-filename-title path)))
     ))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -237,7 +237,7 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my/denote-link-ol-export (link description format)
+<code class="language-lisp"><code>(defun my/denote-link-ol-export (link description format)
   "Modified version of `denote-link-ol-export'.
 Replace html export with `my/denote-html-export'
 
@@ -267,7 +267,7 @@ backend."
                 desc)))))
 
 (org-link-set-parameters "denote" :export #'my/denote-link-ol-export)
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -287,7 +287,7 @@ backend."
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my/upload-to-cdn (file-path md5)
+<code class="language-lisp"><code>(defun my/upload-to-cdn (file-path md5)
   "上传文件到 qiniu 并返回CDN URL"
   (let* ((ext (or (file-name-extension file-path) "bin"))
          (cdn-key (concat my/qiniu-prefix md5 "." ext))
@@ -331,7 +331,7 @@ backend."
         (write-region (point-min) (point-max) html-file))
       ))
   )
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -339,7 +339,7 @@ backend."
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my/generate-org-publish-project-alist ()
+<code class="language-lisp"><code>(defun my/generate-org-publish-project-alist ()
   "Generate `org-publish-project-alist` dynamically for org files with the `blog` tag."
   (let* ((denote-directory denote-note-home)
          (my-blog-files (denote-directory-files "_blog.*\\.org")))
@@ -357,7 +357,7 @@ backend."
        )
       ;; ... other settings
       ("blog" :components ("posts")))))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -383,7 +383,7 @@ backend."
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my/org-publish-sitemap-format-entry (entry style project)
+<code class="language-lisp"><code>(defun my/org-publish-sitemap-format-entry (entry style project)
   "格式化站点地图中的每个条目，显示标题、日期和摘要。"
   (let* ((title (or (my/org-publish-find-keyword entry "TITLE" project)
                     (or (org-publish-find-title entry project)
@@ -398,7 +398,7 @@ backend."
             (if date (org-timestamp-format date "%Y-%m-%d")
               "[无日期]")
             summary)))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -410,7 +410,7 @@ backend."
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my/generate-org-publish-project-alist ()
+<code class="language-lisp"><code>(defun my/generate-org-publish-project-alist ()
   "Generate `org-publish-project-alist` dynamically for org files with the `blog` tag."
   (let* ((denote-directory denote-note-home)
          (my-blog-files (denote-directory-files "_blog.*\\.org")))
@@ -445,7 +445,7 @@ backend."
          )
 
       ("blog" :components ("posts" "pages")))))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -468,7 +468,7 @@ rss 的生成方法也是类似的，但我用了 <code>ox-rss</code> 的方法 
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defconst my/blog-html-preamble "
+<code class="language-lisp"><code>(defconst my/blog-html-preamble "
  &lt;nav&gt;
   &lt;ul&gt;
     &lt;li&gt;&lt;a href=\"/index.html\"&gt;Home&lt;/a&gt;&lt;/li&gt;
@@ -485,7 +485,7 @@ rss 的生成方法也是类似的，但我用了 <code>ox-rss</code> 的方法 
 &lt;p class=\"license\"&gt;License: &lt;a href=\"https://www.creativecommons.org/licenses/by-nc/4.0/deed.zh-hans\"&gt;CC BY-NC 4.0&lt;/a&gt;&lt;/p&gt;
 "
   "`:html-postamble' for blog posts.")
-</code></pre>
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -497,7 +497,7 @@ rss 的生成方法也是类似的，但我用了 <code>ox-rss</code> 的方法 
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defconst my/blog-html-postamble "
+<code class="language-lisp"><code>(defconst my/blog-html-postamble "
 &lt;p class=\"author\"&gt;Author: gsj987&lt;/p&gt;
 &lt;p class=\"date\"&gt;Publish Date: %d&lt;/p&gt;
 &lt;p class=\"license\"&gt;License: &lt;a href=\"https://www.creativecommons.org/licenses/by-nc/4.0/deed.zh-hans\"&gt;CC BY-NC 4.0&lt;/a&gt;&lt;/p&gt;
@@ -506,7 +506,7 @@ rss 的生成方法也是类似的，但我用了 <code>ox-rss</code> 的方法 
 &lt;script&gt;hljs.highlightAll();&lt;/script&gt;
 "
   "`:html-postamble' for blog posts.")
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -514,8 +514,8 @@ rss 的生成方法也是类似的，但我用了 <code>ox-rss</code> 的方法 
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-html">&lt;script src=\"https://unpkg.com/@highlightjs/cdn-assets@11.9.0/languages/lisp.min.js\"&gt;&lt;/script&gt;
-</code></pre>
+<code class="language-html"><code>&lt;script src=\"https://unpkg.com/@highlightjs/cdn-assets@11.9.0/languages/lisp.min.js\"&gt;&lt;/script&gt;
+</code></code></pre>
 </div>
 
 <p>
@@ -523,8 +523,8 @@ rss 的生成方法也是类似的，但我用了 <code>ox-rss</code> 的方法 
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-css">@import url("https://unpkg.com/@highlightjs/cdn-assets@11.9.0/styles/default.min.css");
-</code></pre>
+<code class="language-css"><code>@import url("https://unpkg.com/@highlightjs/cdn-assets@11.9.0/styles/default.min.css");
+</code></code></pre>
 </div>
 
 <p>
@@ -532,7 +532,7 @@ rss 的生成方法也是类似的，但我用了 <code>ox-rss</code> 的方法 
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun my/org-html-wrap-blocks-in-code (src backend info)
+<code class="language-lisp"><code>(defun my/org-html-wrap-blocks-in-code (src backend info)
   "Wrap a source block in &lt;pre&gt;&lt;code class=\"lang\"&gt;.&lt;/code&gt;&lt;/pre&gt;"
   (when (org-export-derived-backend-p backend 'html)
     (replace-regexp-in-string
@@ -546,7 +546,7 @@ rss 的生成方法也是类似的，但我用了 <code>ox-rss</code> 的方法 
 
 (setq org-babel-execute-src-block-p nil ;; 不执行 src block 加速编译
       org-html-htmlize-output-type nil) ;; 不输出 htmlize 
-</code></pre>
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -566,7 +566,7 @@ rss 的生成方法也是类似的，但我用了 <code>ox-rss</code> 的方法 
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-css">/* 手机或小屏幕 */
+<code class="language-css"><code>/* 手机或小屏幕 */
 @media screen and (max-width: 1300px) {
   /* 默认情况 toc 是顺序排列，设一个 max-height 超出部分隐藏 */ 
   #table-of-contents {
@@ -624,7 +624,7 @@ rss 的生成方法也是类似的，但我用了 <code>ox-rss</code> 的方法 
     top: 10em;
   }
 }
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -640,13 +640,13 @@ rss 的生成方法也是类似的，但我用了 <code>ox-rss</code> 的方法 
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-css">body {
+<code class="language-css"><code>body {
   /* 确保兼容性 */ 
   color: var(--color-text);
   /* 暗色模式支持 */
   color: light-dark(var(--color-text), var(--dark-color-text));
 }
-</code></pre>
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -659,7 +659,7 @@ rss 的生成方法也是类似的，但我用了 <code>ox-rss</code> 的方法 
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(use-package simple-httpd
+<code class="language-lisp"><code>(use-package simple-httpd
   :init
   (defun my/preview-blog ()
     "Restart simple-httpd. If it is running, stop it first, then start a new instance."
@@ -682,7 +682,7 @@ rss 的生成方法也是类似的，但我用了 <code>ox-rss</code> 的方法 
     (httpd-start)
     (message "New simple-httpd process started at localhost:8080."))
   )
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>

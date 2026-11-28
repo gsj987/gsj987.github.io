@@ -67,10 +67,10 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-patch">- var e = new WXWebAssembly.RuntimeError(what);
+<code class="language-patch"><code>- var e = new WXWebAssembly.RuntimeError(what);
 - throw e
 + throw what
-</code></pre>
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -86,7 +86,7 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-js">function instantiateArrayBuffer(receiver) {
+<code class="language-js"><code>function instantiateArrayBuffer(receiver) {
   return getBinaryPromise().then(function (binary) {
     return WebAssembly.instantiate(binary, info)
   }).then(function (instance) {
@@ -96,7 +96,7 @@
     abort(reason)
   })
 }
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -104,13 +104,13 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-js">function instantiateArrayBuffer(receiver) {
+<code class="language-js"><code>function instantiateArrayBuffer(receiver) {
   return WXWebAssembly.instantiate("your-lib.wasm", info)
     .then(function(wasm) { 
       receiver(wasm);
      })
 }
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -118,10 +118,10 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-js">function instantiateAsync() {
+<code class="language-js"><code>function instantiateAsync() {
   return instantiateArrayBuffer(receiveInstantiationResult) 
 }
-</code></pre>
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -133,10 +133,10 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-js">DB_NAME: () =&gt; {
+<code class="language-js"><code>DB_NAME: () =&gt; {
   return "EM_FS_" + window.location.pathname
 },
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -144,10 +144,10 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-js">DB_NAME: () =&gt; {
+<code class="language-js"><code>DB_NAME: () =&gt; {
   return "EM_FS_WORKER"
 },
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -155,7 +155,7 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-js">if (ENVIRONMENT_IS_WORKER) {
+<code class="language-js"><code>if (ENVIRONMENT_IS_WORKER) {
   scriptDirectory = self.location.href
 } else if (typeof document != "undefined" &amp;&amp; document.currentScript) {
   scriptDirectory = document.currentScript.src
@@ -165,7 +165,7 @@ if (scriptDirectory.indexOf("blob:") !== 0) {
 } else {
   scriptDirectory = ""
 }
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -173,8 +173,8 @@ if (scriptDirectory.indexOf("blob:") !== 0) {
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-js">scriptDirectory = ""
-</code></pre>
+<code class="language-js"><code>scriptDirectory = ""
+</code></code></pre>
 </div>
 
 <p>
@@ -182,10 +182,10 @@ if (scriptDirectory.indexOf("blob:") !== 0) {
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-js">function createNamedFunction(name, body) {
+<code class="language-js"><code>function createNamedFunction(name, body) {
   return ()=&gt;{}
 }
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -193,9 +193,9 @@ if (scriptDirectory.indexOf("blob:") !== 0) {
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-patch">- } else _emscripten_get_now = (() =&gt; performance.now());
+<code class="language-patch"><code>- } else _emscripten_get_now = (() =&gt; performance.now());
 + } else _emscripten_get_now = (() =&gt; new Date().getTime());
-</code></pre>
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -207,9 +207,9 @@ if (scriptDirectory.indexOf("blob:") !== 0) {
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-patch">- run();
+<code class="language-patch"><code>- run();
 + export default Module;
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -217,14 +217,14 @@ if (scriptDirectory.indexOf("blob:") !== 0) {
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-js">const wasm = require('./lib').default
+<code class="language-js"><code>const wasm = require('./lib').default
 
 wasm.onRuntimeInitialized = ()=&gt; {
     // your callback
 };
 
 wasm.run(); // start loading
-</code></pre>
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -241,7 +241,7 @@ WebAssembly 中无法直接访问到 js 空间中的内存，我们需要手动�
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-js">const { width, height, data } = payload;
+<code class="language-js"><code>const { width, height, data } = payload;
 
 let buffer = wasm._malloc(4 * width * height); 
 const newData = new Uint8Array(data);
@@ -251,7 +251,7 @@ wasm._analyse(buffer);
 
 // free
 wasm._free(buffer);
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>

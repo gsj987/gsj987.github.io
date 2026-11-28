@@ -271,7 +271,7 @@ Transform selected Org content into a concise, structured outline.
 
 <div class="org-src-container">
 <pre>
-<code class="language-emacs-lisp">(:file "/path/to/org-ai-skills/skills/001-generate-structured-notes.org"
+<code class="language-emacs-lisp"><code>(:file "/path/to/org-ai-skills/skills/001-generate-structured-notes.org"
  :title "Skill: Generate Structured Notes"
  :skill-id "gen-notes"
  :description "Transform selected Org content into a concise, structured outline."
@@ -286,7 +286,7 @@ Transform selected Org content into a concise, structured outline.
  :function-definitions ["(defun org-ai-skills-read-buffer ... )"]
  :raw-sections (:description "..." :contracts "..." :requirements "...")
  :tags (:effect "pure" :invocation "suggest" :context "project" :determinism "deterministic"))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -411,7 +411,7 @@ Babel 代码块可以直接在 Org buffer 中执行（org-babel-execute-src-bloc
 
 <div class="org-src-container">
 <pre>
-<code class="language-emacs-lisp">#!/usr/bin/emacs --script
+<code class="language-emacs-lisp"><code>#!/usr/bin/emacs --script
 ;;; scripts/search-financial-news.el --- Search financial news
 
 (add-to-list 'load-path "/path/to/org-ai-skills/elisp")
@@ -420,7 +420,7 @@ Babel 代码块可以直接在 Org buffer 中执行（org-babel-execute-src-bloc
 (let* ((date (or (car argv) (format-time-string "%Y-%m-%d")))
        (limit (string-to-number (or (cadr argv) "10"))))
   (org-ai-skills-search-financial-news :date date :limit limit))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -709,7 +709,7 @@ This document contains the full technical specification for gen-notes skill.
 </tr>
 
 <tr>
-<td class="org-left">&#xa0;</td>
+<td class="org-left">&nbsp;</td>
 <td class="org-left">预设任务意图支持</td>
 </tr>
 </tbody>

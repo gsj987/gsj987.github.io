@@ -147,7 +147,7 @@ To integrate gptel into org-mode for guiding document writing:
 
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun gptel-explain-code (bounds &amp;optional directive)
+<code class="language-lisp"><code>(defun gptel-explain-code (bounds &amp;optional directive)
     "Send the selected code from expression to GPT for explanation."
     (interactive
      (list
@@ -183,7 +183,7 @@ To integrate gptel into org-mode for guiding document writing:
                               (window-height . ,#'fit-window-to-buffer)))))))
 
     )
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -192,8 +192,8 @@ To integrate gptel into org-mode for guiding document writing:
 
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(define-key embark-region-map (kbd "0") 'gptel-explain-code)
-</code></pre>
+<code class="language-lisp"><code>(define-key embark-region-map (kbd "0") 'gptel-explain-code)
+</code></code></pre>
 </div>
 
 <p>

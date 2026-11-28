@@ -92,7 +92,7 @@
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-yaml">version: '3'
+<code class="language-yaml"><code>version: '3'
 services:
   prisma:
     image: prismagraphql/prisma:1.31
@@ -116,7 +116,7 @@ services:
       MYSQL_ROOT_PASSWORD: prisma
     volumes:
       - ./mysql:/var/lib/mysql
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -124,8 +124,8 @@ services:
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash">docker-compose up -d
-</code></pre>
+<code class="language-bash"><code>docker-compose up -d
+</code></code></pre>
 </div>
 
 <p>
@@ -141,11 +141,11 @@ services:
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash"># 安装 prisma-cli
+<code class="language-bash"><code># 安装 prisma-cli
 npm install -g prisma
 # 初始化连接
 prisma init --endpoint [http://localhost:4466](http://localhost:4466)
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -164,7 +164,7 @@ prisma init --endpoint [http://localhost:4466](http://localhost:4466)
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-graphql">type Product {
+<code class="language-graphql"><code>type Product {
   id: ID! @id
   name: String!
   price: Int!
@@ -182,7 +182,7 @@ type OrderDetail {
   product: Product! @relation(link: INLINE)
   order: Order! @relation(link: INLINE)
 }
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -190,8 +190,8 @@ type OrderDetail {
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash">prisma deploy
-</code></pre>
+<code class="language-bash"><code>prisma deploy
+</code></code></pre>
 </div>
 
 <p>
@@ -207,10 +207,10 @@ type OrderDetail {
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-yaml">generate:  
+<code class="language-yaml"><code>generate:  
 - generator: javascript-client
   output: ./generated/prisma-client/
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -218,8 +218,8 @@ type OrderDetail {
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash">prisma generate
-</code></pre>
+<code class="language-bash"><code>prisma generate
+</code></code></pre>
 </div>
 
 <p>
@@ -235,12 +235,12 @@ type OrderDetail {
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash"># 创建 js 脚本
+<code class="language-bash"><code># 创建 js 脚本
 touch index.js
 # 初始化 nodejs 环境
 npm init -y
 npm install --save prisma-client-lib
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -248,7 +248,7 @@ npm install --save prisma-client-lib
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-js">const { prisma } = require('./generated/prisma-client')
+<code class="language-js"><code>const { prisma } = require('./generated/prisma-client')
 
 async function createDB() {
     // 创建一个新产品
@@ -292,7 +292,7 @@ async function createDB() {
 }
 
 createDB().catch(e =&gt; console.error(e))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -323,7 +323,7 @@ createDB().catch(e =&gt; console.error(e))
 </p>
 
 <p>
-ORM 的作用是对象为先，先有对象，自动映射到 SQL，而不是先有数据库，再将表映射到对象。后者叫面向数据库编程，可以解决问题也很方便，但是不适合业务复杂的企业应用。前者的对象优先的 ORM，比如.net 的 EF 框架，就是这种类型，这样的 ORM 让模型与数据库无关，与存储过程无关，只与业务模型有关，理清软件的核心&#x2013;业务。这也是洋葱架构的核心观点。
+ORM 的作用是对象为先，先有对象，自动映射到 SQL，而不是先有数据库，再将表映射到对象。后者叫面向数据库编程，可以解决问题也很方便，但是不适合业务复杂的企业应用。前者的对象优先的 ORM，比如.net 的 EF 框架，就是这种类型，这样的 ORM 让模型与数据库无关，与存储过程无关，只与业务模型有关，理清软件的核心&ndash;业务。这也是洋葱架构的核心观点。
 </p>
 
 <p>

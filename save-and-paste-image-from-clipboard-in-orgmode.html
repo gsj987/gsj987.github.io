@@ -54,8 +54,8 @@ Linux 和 MacOS 的用户直接可以用 org-download 之类的插件，或者�
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-powershell">powershell -command "Add-Type -AssemblyName System.Windows.Forms;if ($([System.Windows.Forms.Clipboard]::ContainsImage())) {$image = [System.Windows.Forms.Clipboard]::GetImage();[System.Drawing.Bitmap]$image.Save('filepath.jpg',[System.Drawing.Imaging.ImageFormat]::Jpeg); Write-Output 'clipboard content saved as file'} else {Write-Output 'clipboard does not contain image data'}"
-</code></pre>
+<code class="language-powershell"><code>powershell -command "Add-Type -AssemblyName System.Windows.Forms;if ($([System.Windows.Forms.Clipboard]::ContainsImage())) {$image = [System.Windows.Forms.Clipboard]::GetImage();[System.Drawing.Bitmap]$image.Save('filepath.jpg',[System.Drawing.Imaging.ImageFormat]::Jpeg); Write-Output 'clipboard content saved as file'} else {Write-Output 'clipboard does not contain image data'}"
+</code></code></pre>
 </div>
 
 <p>
@@ -63,14 +63,14 @@ Linux 和 MacOS 的用户直接可以用 org-download 之类的插件，或者�
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun org-docs-insert-image-from-clipboard ()
+<code class="language-lisp"><code>(defun org-docs-insert-image-from-clipboard ()
   "Take a screenshot into a time stamped unique-named file in the
    same directory as the org-buffer and insert a link to this file."  
    (interactive)
    (setq (jpg-file-name (format-time-string "%Y%m%d_%H%M%S.jpg")))
    (shell-command (concat "powershell -command \"Add-Type -AssemblyName System.Windows.Forms;if ($([System.Windows.Forms.Clipboard]::ContainsImage())) {$image = [System.Windows.Forms.Clipboard]::GetImage();[System.Drawing.Bitmap]$image.Save('" jpg-file-name "',[System.Drawing.Imaging.ImageFormat]::Png); Write-Output 'clipboard content saved as file'} else {Write-Output 'clipboard does not contain image data'}\""))
    (insert (concat "[[file:" jpg-file-name "]]"))
-</code></pre>
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -82,7 +82,7 @@ Linux 和 MacOS 的用户直接可以用 org-download 之类的插件，或者�
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(defun org-docs-insert-image-from-clipboard ()
+<code class="language-lisp"><code>(defun org-docs-insert-image-from-clipboard ()
     "Take a screenshot into a time stamped unique-named file in the
    same directory as the org-buffer and insert a link to this file."
     (interactive)
@@ -93,7 +93,7 @@ Linux 和 MacOS 的用户直接可以用 org-download 之类的插件，或者�
     (shell-command (concat "powershell -command \"Add-Type -AssemblyName System.Windows.Forms;if ($([System.Windows.Forms.Clipboard]::ContainsImage())) {$image = [System.Windows.Forms.Clipboard]::GetImage();[System.Drawing.Bitmap]$image.Save('" jpg-path "',[System.Drawing.Imaging.ImageFormat]::Jpeg); Write-Output 'clipboard content saved as file'} else {Write-Output 'clipboard does not contain image data'}\""))
     (insert (concat "[[file:" jpg-path "]]"))
     ))
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -116,8 +116,8 @@ Linux 和 MacOS 的用户直接可以用 org-download 之类的插件，或者�
 
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">(f-relative jpg-path  (f-dirname buffer-file-name))
-</code></pre>
+<code class="language-lisp"><code>(f-relative jpg-path  (f-dirname buffer-file-name))
+</code></code></pre>
 </div>
 
 <p>
@@ -130,7 +130,7 @@ Linux 和 MacOS 的用户直接可以用 org-download 之类的插件，或者�
 <div class="outline-text-2" id="text-orgf3035f3">
 <div class="org-src-container">
 <pre>
-<code class="language-lisp">;; orgmode import image from clipboard
+<code class="language-lisp"><code>;; orgmode import image from clipboard
 (defun org-docs-insert-image-from-clipboard ()
     "Take a screenshot into a time stamped unique-named file in the
     same directory as the org-buffer and insert a link to this file."
@@ -145,7 +145,7 @@ Linux 和 MacOS 的用户直接可以用 org-download 之类的插件，或者�
           ))
 ;; set keybinding
 (global-set-key (kbd "M-o M-v") 'org-docs-insert-image-from-clipboard)
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>

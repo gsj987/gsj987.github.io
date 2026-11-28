@@ -102,8 +102,8 @@ Android 是基于 Linux 的 OS，所以想要在 ARM 的 Linux 上，比如树�
 
 <div class="org-src-container">
 <pre>
-<code class="language-bash">sudo apt-get install make automake autoconf libtool pkg-config
-</code></pre>
+<code class="language-bash"><code>sudo apt-get install make automake autoconf libtool pkg-config
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -140,9 +140,9 @@ Android 是基于 Linux 的 OS，所以想要在 ARM 的 Linux 上，比如树�
 
 <div class="org-src-container">
 <pre>
-<code class="language-bash">cd jpeg-library
+<code class="language-bash"><code>cd jpeg-library
 &lt;path-to-ndk&gt;/ndk-build
-</code></pre>
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -154,11 +154,11 @@ libhybris 在树莓派上编译。首先下载 android-headers，注意和之前
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash">wget https://launchpad.net/ubuntu/+archive/primary/+files/android-headers_23.orig.tar.gz
+<code class="language-bash"><code>wget https://launchpad.net/ubuntu/+archive/primary/+files/android-headers_23.orig.tar.gz
 tar -xvzf android-headers_23.orig.tar.gz
 sudo mv -f android-headers-23/23 /usr/include/android-headers
 rm -rf android-headers_23.orig.tar.gz android-headers-23
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -166,9 +166,9 @@ rm -rf android-headers_23.orig.tar.gz android-headers-23
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash">git clone git@github.com:libhybris/libhybris.git
+<code class="language-bash"><code>git clone git@github.com:libhybris/libhybris.git
 cd libhybris/hybris
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -176,8 +176,8 @@ cd libhybris/hybris
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash">sudo apt install libwayland-dev
-</code></pre>
+<code class="language-bash"><code>sudo apt install libwayland-dev
+</code></code></pre>
 </div>
 
 <p>
@@ -185,8 +185,8 @@ cd libhybris/hybris
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash">make[2]: *** No rule to make target '../egl/platforms/common/libwayland-egl.la', needed by
-</code></pre>
+<code class="language-bash"><code>make[2]: *** No rule to make target '../egl/platforms/common/libwayland-egl.la', needed by
+</code></code></pre>
 </div>
 
 <p>
@@ -194,10 +194,10 @@ cd libhybris/hybris
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash">./autogen.sh --with-android-headers=/usr/include/android-headers --prefix=/opt/libhybris --enable-wayland
+<code class="language-bash"><code>./autogen.sh --with-android-headers=/usr/include/android-headers --prefix=/opt/libhybris --enable-wayland
 make
 sudo make install
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -213,10 +213,10 @@ sudo make install
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-c">#include &lt;hybris/internal/binding.h&gt;
+<code class="language-c"><code>#include &lt;hybris/internal/binding.h&gt;
 /* 改成 */
 #include &lt;hybris/common/binding.h&gt;
-</code></pre>
+</code></code></pre>
 </div>
 
 <p>
@@ -224,8 +224,8 @@ sudo make install
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash">export LD_LIBRARY_PATH="/opt/libhybris/lib/"
-</code></pre>
+<code class="language-bash"><code>export LD_LIBRARY_PATH="/opt/libhybris/lib/"
+</code></code></pre>
 </div>
 
 <p>
@@ -233,7 +233,7 @@ sudo make install
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash"># jpeg-bridge
+<code class="language-bash"><code># jpeg-bridge
 cd jpeg-bridge
 ./configure --with-hybris-internal-include-path=/opt/libhybris/include/
 make
@@ -242,7 +242,7 @@ make
 cd jpeg-client
 ./configure
 make
-</code></pre>
+</code></code></pre>
 </div>
 </div>
 </div>
@@ -265,8 +265,8 @@ make
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash">dlfcn.c:205:17: error: initializer element is not constant
-</code></pre>
+<code class="language-bash"><code>dlfcn.c:205:17: error: initializer element is not constant
+</code></code></pre>
 </div>
 
 <p>
@@ -274,8 +274,8 @@ make
 </p>
 <div class="org-src-container">
 <pre>
-<code class="language-bash">./autogen.sh --with-android-headers=/usr/include/android-headers --prefix=/opt/libhybris --enable-arch=arm64 --enable-wayland
-</code></pre>
+<code class="language-bash"><code>./autogen.sh --with-android-headers=/usr/include/android-headers --prefix=/opt/libhybris --enable-arch=arm64 --enable-wayland
+</code></code></pre>
 </div>
 
 <p>
