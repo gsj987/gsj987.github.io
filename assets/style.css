@@ -1339,6 +1339,23 @@ section#content > .org-ul > li:first-child .pub-desc {
   }
 }
 
+/* Utterances comments */
+.comments {
+  margin-top: var(--space-2xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid
+    light-dark(var(--color-border), var(--dark-color-border));
+}
+
+.comments h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-md);
+}
+
+.comments .utterances {
+  max-width: 100%;
+}
+
 /* Mermaid diagrams mobile optimization */
 .mermaid {
   overflow-x: auto;

@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>阅读笔记 - 2026-11-29</title>
+<meta name="author" content="gsj987" />
+<meta name="generator" content="Org Mode" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap"/>
+  <link rel="stylesheet" href="/assets/style.css" type="text/css"/>
+</head>
+<body class="page-reading-notes-detail">
+<div id="preamble" class="status">
+
+<div class="ally-nav">
+  <a href="#content">跳到主要内容</a>
+</div>
+ <nav>
+  <ul>
+    <li><a href="/index.html">首页</a></li>
+    <li><a aria-current="page" href="/reading-notes/index.html">阅读笔记</a></li>
+    <li><a href="/about.html">关于</a></li>
+    <li><a href="/rss.xml">订阅 RSS</a></li>
+    <li><a href="https://github.com/gsj987/">GitHub</a></li>
+  </ul>
+</nav>
+</div>
+<section id="content" class="content">
+<h1 class="title">阅读笔记 - 2026-11-29</h1>
+<div id="outline-container-org5949f8c" class="outline-2">
+<h2 id="org5949f8c"><span id="read-item-1" class="read-anchor" aria-hidden="true"></span> Daft：Python 原生的分布式查询引擎 | Coding Husky</h2>
+<div class="outline-text-2" id="text-org5949f8c">
+<p class="read-link"><a href="https://ericfu.me/daft/" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：ericfu.me">原文（ericfu.me）</a></p>
+</div>
+<div id="outline-container-org6362ec5" class="outline-3">
+<h3 id="org6362ec5">要点</h3>
+<div class="outline-text-3" id="text-org6362ec5">
+<ul class="org-ul">
+<li>一个由 python 实现的原生分布式数据查询引擎，支持本地单机和分布式查询，支持 dataframe 式或 sql 式查询，是 pyspark 的替代，但不依赖 jvm</li>
+<li>因为不依赖 jvm ，所以不需要和 pyspark 一样做数据转化，从而提升性能</li>
+<li>比其他的竞品，能同时支持本地和分布式，支持对 sql 的优化查询，支持更高级的查询优化</li>
+<li>因为现在大多数数据科学都已经转 python ，所以一套 python 原生的方案比 spark 这样传统的 jvm 方案更适合现代数据引擎</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org73b4269" class="outline-3">
+<h3 id="org73b4269">我的观点</h3>
+<div class="outline-text-3" id="text-org73b4269">
+<ul class="org-ul">
+<li>价值：初建项目可以试试这个方案，但对于已经成熟的项目， spark 始终因其生态而无可撼动。</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="outline-container-org8a4b507" class="outline-2">
+<h2 id="org8a4b507"><span id="read-item-2" class="read-anchor" aria-hidden="true"></span> ECA - Free Open Source AI Pair Programming in Any Editor - ECA - Editor Code Assistant</h2>
+<div class="outline-text-2" id="text-org8a4b507">
+<p class="read-link"><a href="https://eca.dev/" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：eca.dev">原文（eca.dev）</a></p>
+</div>
+<div id="outline-container-org2113415" class="outline-3">
+<h3 id="org2113415">要点</h3>
+<div class="outline-text-3" id="text-org2113415">
+<ul class="org-ul">
+<li>一套协议化的 agent 与 editor 绑定的框架，让 agent 可以和多种 editor 双向绑定，标准化编辑、改动、通知状态等交互方式</li>
+<li>提供了 agent 编排、扩展机制、可观测性、可编程性</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org059228a" class="outline-3">
+<h3 id="org059228a">我的观点</h3>
+<div class="outline-text-3" id="text-org059228a">
+<ul class="org-ul">
+<li>价值：不如 herdr 的模式， editor 结合 agent 进行深度绑定很可能是一个伪命题，现在主流实现都是 agent 是 agent ， editor 是 editor ，甚至 agent 编排这种工作都已经被通用 agent 模式给替代</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="outline-container-org500a5e1" class="outline-2">
+<h2 id="org500a5e1"><span id="read-item-3" class="read-anchor" aria-hidden="true"></span> 我如何使用 Claude Code |鲍里斯·塔内 &mdash; How I Use Claude Code | Boris Tane</h2>
+<div class="outline-text-2" id="text-org500a5e1">
+<p class="read-link"><a href="https://boristane.com/blog/how-i-use-claude-code/" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：boristane.com">原文（boristane.com）</a></p>
+</div>
+<div id="outline-container-orgdc7b563" class="outline-3">
+<h3 id="orgdc7b563">要点</h3>
+<div class="outline-text-3" id="text-orgdc7b563">
+<ul class="org-ul">
+<li>和 agent 交互时需要首先和他充分沟通，审核他的研究和计划后，再交给他实现，会节省很多时间</li>
+<li>plan需要人来主导，仔细看 agent 的每一项规划，给出人的判断，简化他的设计，缩小他的工作范围</li>
+<li>一些必要的提示词很关键，比如仔细研究，充分调研等，会指导 agent 更深入的看代码</li>
+<li>开始实施以后人必须手动验收每一个实现，当然此时以后人的指令可以简单，因为已经有代码部分可以参考了。必要时还能直接 git revert 让 ai 重新实现一遍，速度可能还更快</li>
+<li>单一任务在单次的长会话中进行开发，尽量保持上下文，会比较有效</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orged5fc42" class="outline-3">
+<h3 id="orged5fc42">我的观点</h3>
+<div class="outline-text-3" id="text-orged5fc42">
+<ul class="org-ul">
+<li>价值：看的出是 agent code 的经验之谈，我们自己做开发的时候也都是这么做的。总的来说，代码可以 ai 来写，但代码打算怎么写，代码具体怎么写的，必须人来主导，才能有让 ai 把代码写好的可能性。</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="outline-container-orgadea99b" class="outline-2">
+<h2 id="orgadea99b"><span id="read-item-4" class="read-anchor" aria-hidden="true"></span> 使用 Claude Code 将一个 30,000 行的 Go 项目移植到 Rust：代理团队与线束调优 - Lv. MAX &mdash; Porting a 30,000-Line Go Pro…</h2>
+<div class="outline-text-2" id="text-orgadea99b">
+<p class="read-link"><a href="https://maxlv.net/blog/porting-mihomo-to-rust-with-claude/" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：maxlv.net">原文（maxlv.net）</a></p>
+</div>
+<div id="outline-container-org667df51" class="outline-3">
+<h3 id="org667df51">要点</h3>
+<div class="outline-text-3" id="text-org667df51">
+<ul class="org-ul">
+<li>项目是把 go 项目迁移到 rust ，使用 agent 来实现，使用了多角色和 spec driven 的方式来实现迁移。设定的角色是架构师、pm、工程师和测试，并以一个固定的流程来实现这些代码。</li>
+<li>作者使用 claude.md 规范全局，使用 memory 实现跨 session 同步</li>
+<li>迁移过程中每一步设计都要评估和上游之间差异，并使用大量测试对其覆盖</li>
+<li>文档需要有一个固定的流程，人需要参与其中用于不同层面特别是架构的决策，各 milestone 之间要保持一致避免上下文知识丢失</li>
+<li>用了4周时间实现了3万行代码项目的迁移</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgfb6a492" class="outline-3">
+<h3 id="orgfb6a492">我的观点</h3>
+<div class="outline-text-3" id="text-orgfb6a492">
+<p>
+比较常规的项目迁移日志，使用 agent 的方式老生常谈。他的经验里也强调了人在决策中的作用，spec和文档的作用等。现在我觉得角色和流程是那个不太重要的部分。不过由于这个项目是已有代码的迁移，我觉得设计好各环节然后让其自动执行，是可行的。但对于新项目或开放型项目，可能没办法固定出这么严格的流程和角色定义的。
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-orgb2a0b6c" class="outline-2">
+<h2 id="orgb2a0b6c"><span id="read-item-5" class="read-anchor" aria-hidden="true"></span> kLeZ/blueprint.el: Architecture documentation IDE</h2>
+<div class="outline-text-2" id="text-orgb2a0b6c">
+<p class="read-link"><a href="https://github.com/kLeZ/blueprint.el" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：github.com">原文（github.com）</a></p>
+</div>
+<div id="outline-container-orgdcd94df" class="outline-3">
+<h3 id="orgdcd94df">要点</h3>
+<div class="outline-text-3" id="text-orgdcd94df">
+<ul class="org-ul">
+<li>基于 arc42 方法论，提供统一的架构文档规范、组件组织结构和编写模板。</li>
+</ul>
+<ul class="org-ul">
+<li>将组件职责、依赖关系、功能规格、非功能性需求及架构决策等信息结构化，以纯文本形式维护。</li>
+<li>支持自动生成 C4 架构图、组件依赖图及完整的架构报告。</li>
+<li>提供 Linter、文档健康度评分、风险管理和 CI 集成，使架构文档具备一定的可计算性和可验证性。</li>
+<li>通过 Emacs 交互命令提供文档创建、编辑、导航、检查及交付能力，形成一套面向软件架构设计的专用 IDE，有命令工作台（ transient 风格菜单）、架构管理工作台、衍生物等视图。</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org45f41aa" class="outline-3">
+<h3 id="org45f41aa">我的观点</h3>
+<div class="outline-text-3" id="text-org45f41aa">
+<p>
+从设计上来讲很像是一个国企软件外包项目的交付文档的设计，有这么一点过度文档化的倾向，传统软件工程的味道跃然纸上。
+</p>
+
+<p>
+但反过头来说， ai 时代我们是不是可以从头再审视一下瀑布流式设计的软件工程方案，以前因为大而全的设计过于复杂，而且很容易在长期迭代中因为实现和设计偏离导致文档无法维护，这种现象在 ai 时代其实能很大程度的解决，而且如果初期设计不够全面，强行套敏捷流程进 agent 开发流程，反而会产生局部最优不等于全局最优的情况。
+</p>
+
+<p>
+我们可以分两头说，规范性的整体架构设计，以及随着迭代对文档的更新，都可以由 agent 来完成。但对于需要上线后才能验证的内容，比如策略效果、数据分布、性能瓶颈，还有产品设计上的假设和迭代等，还是通过敏捷式的快速发布、反馈、迭代的流程来完成。
+</p>
+
+<p>
+blueprint.el 这个项目如果不面向人类设计者，是一个人类和 agent 协同工作的软件文档设计工作台，可能价值会很大，值得跟踪这个方向的进展。
+</p>
+</div>
+</div>
+</div>
+</section>
+<div id="postamble" class="status">
+<div class="comments">
+  <h2>评论</h2>
+  <script src="https://utteranc.es/client.js"
+          repo="gsj987/gsj987.github.io"
+          issue-term="pathname"
+          theme="preferred-color-scheme"
+          crossorigin="anonymous"
+          async>
+  </script>
+</div>
+
+<p class="copyright">© [2019-2026] [<a href="https://x.com/gsj987" target="_blank" rel="noopener noreferrer">gsj987</a>]</p>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C71VVP1YSV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-C71VVP1YSV');
+</script>
+</div>
+</body>
+</html>
