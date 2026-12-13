@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>当好一名师长：做负责任的 Agent 使用者</title>
+<meta name="author" content="gsj987" />
+<meta name="generator" content="Org Mode" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap"/>
+  <link rel="stylesheet" href="/assets/style.css" type="text/css"/>
+</head>
+<body>
+<div id="preamble" class="status">
+
+<div class="ally-nav">
+  <a href="#content">跳到主要内容</a>
+</div>
+ <nav>
+  <ul>
+    <li><a href="/index.html">首页</a></li>
+    <li><a href="/reading-notes/index.html">阅读笔记</a></li>
+    <li><a href="/about.html">关于</a></li>
+    <li><a href="/rss.xml">订阅 RSS</a></li>
+    <li><a href="https://github.com/gsj987/">GitHub</a></li>
+  </ul>
+</nav>
+</div>
+<div id="content" class="content">
+<h1 class="title">当好一名师长：做负责任的 Agent 使用者</h1>
+<div id="table-of-contents" role="doc-toc">
+<h2>目录</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org39a4aac">1936 年的一份谈话</a></li>
+<li><a href="#org80d5998">把九条用在 Agent 上</a>
+<ul>
+<li><a href="#org0e540ba">1. 要勤快：不能因为有了 Agent 就放弃工程实践</a></li>
+<li><a href="#org696a1ec">2. 要摸清上级的意图：始终掌握项目的真实目的</a></li>
+<li><a href="#orgeb33cb0">3. 要调查研究：不能只听 Agent 的汇报</a></li>
+<li><a href="#org394f2eb">4. 要有个活地图：人必须掌握系统全局</a></li>
+<li><a href="#orgb9ba163">5. 要把各方面的问题想够想透：人负责主要矛盾，并消灭坏味道</a></li>
+<li><a href="#org77f8d11">6. 要及时下决心：不要把决策责任推给 Agent</a></li>
+<li><a href="#org4b2093d">7/8/9. 建立稳定的指挥体系和纪律作风：持续维护 Agent 的技能与工作流</a></li>
+</ul>
+</li>
+<li><a href="#org6ed4cda">为什么是师长</a></li>
+<li><a href="#org24eef6b">职业分工与责任分工</a></li>
+<li><a href="#orgb48a104">过早成为军长是危险的</a></li>
+<li><a href="#org7fd48a5">总结</a></li>
+</ul>
+</div>
+</div>
+<p>
+2026 年接近尾声，整个软件行业都在这一年经历了大规模的 AI 开发实践。去年此时，大家还只是用 Copilot 或 Cursor 之类的工具辅助写代码，现在几乎所有代码都由 Agent 完成。不只是编程，围绕公司日常经营的一切事务，都大有离开 Agent 就无法运转的态势。
+</p>
+
+<p>
+繁荣之下也有担忧。Addy Osmani 在 X 上的热帖“<a href="https://x.com/addyosmani/status/2117512471930167377">Critical thinking when agents do the work</a>”提出，人不能在思维上向 Agent 自我投降，引起了很多共鸣。我自己在日常工作中，也要面对 Agent、或者使用 Agent 的开发者产出的 AI slop 充斥代码库和各种文档报告：海量的内容读不过来，也因此出过不少线上问题。
+</p>
+
+<p>
+但 AI 提效、极大降低各种技能门槛，是实打实的收益。开发者和管理者真正要应对的课题，是找到一条正确的准则：既用好 Agent 的效率，又不让它失控。
+</p>
+<div id="outline-container-org39a4aac" class="outline-2">
+<h2 id="org39a4aac">1936 年的一份谈话</h2>
+<div class="outline-text-2" id="text-org39a4aac">
+<p>
+1936 年 12 月，杨成武由师政治委员改任师长，自觉缺乏经验，便向林彪请教。林彪当年 29 岁，同他讲了九条。杨成武后来说，自己几十年一直以此作为工作的准则。这份谈话笔记，就是著名的 <a href="https://www.marxists.org/chinese/linbiao/mia-chinese-linbiao-193612.htm">《怎么当好一名师长》</a>。
+</p>
+
+<p>
+以下按原文顺序概括九条，并结合现代管理语境略作解释。
+</p>
+
+<p>
+<b>一、要勤快</b> 领导者必须亲自掌握重要情况、检查关键工作，不能只依靠下属汇报。林彪认为，很多失败表面上是临机决策失误，实际上是平时的思想准备、组织准备和基础工作没有做到位。
+</p>
+
+<p>
+<b>二、要摸清上级的意图</b> 不仅要知道上级要求做什么，更要理解自己的任务在全局中的地位和作用。只有真正理解了战略意图，才能在客观条件变化时突破原有方案，创造性地完成任务。理解意图，是发挥主观能动性的前提。
+</p>
+
+<p>
+<b>三、要调查研究</b> 持续掌握客观情况，不断深化认识，而不是等到需要决策时才去收集信息。所谓急中生智，本质上是长期积累和调查研究的结果；决策的坚定性也来自对情况的充分认识，而不是个人性格上的果断。
+</p>
+
+<p>
+<b>四、要有个活地图</b> 领导者必须在头脑中形成对全局的清晰认识，而不是需要时才去翻资料。对应到现代管理，就是对业务结构、技术体系、人员能力、资源分布和外部环境形成一个随时可以调用的心智模型。
+</p>
+
+<p>
+<b>五、要把各方面的问题想够想透</b> 组织大家充分提出问题，尤其要考虑最坏的情况并寻找解决办法。不能因为某个问题难以解决，就假装它不存在。工作推进的过程，本身就是不断发现问题、回答问题的过程。
+</p>
+
+<p>
+<b>六、要及时下决心</b> 充分准备不意味着追求绝对确定性。条件基本成熟时就应当果断行动，剩余的不确定性，靠组织能力、执行能力和人的创造性来弥补。这里实际上区分了两种行为：无根据的冒险，和建立在充分认识基础上的风险承担。
+</p>
+
+<p>
+<b>七、要有一个很好的很团结的班子</b> 领导班子必须有共同的认识，行动协调，主动承担责任，不能相互推诿，也不能以旁观者的姿态对待工作。班子形不成合力，增加管理人员反而可能降低组织效能。
+</p>
+
+<p>
+<b>八、要有一个很好的战斗作风</b> 组织的执行力不是靠口号建立的，而是在实际工作和困难任务中逐步培养的。尤其重要的是领导者的示范作用——干部的工作标准、责任意识和执行习惯，会逐渐成为整个组织的作风。
+</p>
+
+<p>
+<b>九、要重视政治，亲自做政治工作</b> 领导者不仅要负责业务，也要负责成员的思想建设、共同目标、行动意愿和专业能力培养。组织的凝聚力与专业能力不是相互替代，而是相互增强的关系。
+</p>
+
+<p>
+这篇文章讲的虽然是军事指挥，实际上是一套相当系统的中层领导者工作方法论：如何在不确定性中建立确定性的行动能力。
+</p>
+</div>
+</div>
+<div id="outline-container-org80d5998" class="outline-2">
+<h2 id="org80d5998">把九条用在 Agent 上</h2>
+<div class="outline-text-2" id="text-org80d5998">
+<p>
+开发者使用 Agent，也就获得了对 Agent 的指挥权。如果 Agent 是基层官兵，那么人的职责就不该是亲自参与每一次代码修改，也不该是下达命令后等待结果，而是成为一名合格的工程指挥员。
+</p>
+
+<p>
+按这个角度重读九条，几乎每一条都有很强的现实指导意义。
+</p>
+</div>
+<div id="outline-container-org0e540ba" class="outline-3">
+<h3 id="org0e540ba">1. 要勤快：不能因为有了 Agent 就放弃工程实践</h3>
+<div class="outline-text-3" id="text-org0e540ba">
+<p>
+使用 Agent 编程最危险的倾向，是人的工作逐渐退化为提需求、批方案、验收结果。但作为指挥员，你仍然需要主动阅读关键代码、检查系统运行状态、抽查测试结果、了解 Agent 的实际工作进展。
+</p>
+
+<p>
+这里的勤快不是亲自写多少代码，而是保持对工程实际情况的接触：可以外包劳动，不能外包对实际情况的认识。否则随着项目规模扩大，你会逐渐丧失判断 Agent 工作质量的能力，最后只能依赖 Agent 对自身工作的评价。
+</p>
+</div>
+</div>
+<div id="outline-container-org696a1ec" class="outline-3">
+<h3 id="org696a1ec">2. 要摸清上级的意图：始终掌握项目的真实目的</h3>
+<div class="outline-text-3" id="text-org696a1ec">
+<p>
+在 Agent 编程中，你的上级可以理解为业务目标、用户需求，或者你自己的产品战略。Agent 很容易在一个局部问题上投入大量资源，甚至做出非常精致的实现，而这个问题可能根本不值得解决。
+</p>
+
+<p>
+人必须清楚：为什么要建这个系统？当前任务在整个项目中处于什么位置？哪些问题必须解决，哪些可以暂时容忍？哪些设计原则不可妥协？这不是项目初期做一次就结束，而是在执行过程中、在项目完成后的汇报里，都要反复确认。
+</p>
+
+<p>
+指挥员的职责之一，就是不断纠正资源投入与战略目标之间的偏差。
+</p>
+</div>
+</div>
+<div id="outline-container-orgeb33cb0" class="outline-3">
+<h3 id="orgeb33cb0">3. 要调查研究：不能只听 Agent 的汇报</h3>
+<div class="outline-text-3" id="text-orgeb33cb0">
+<p>
+要不断提高自己对项目的理解：架构设计、实现方式、测试覆盖，都要通过审查、学习和思考去验证，从而检验自己对架构的理解是否成立，对 Agent 的实现方式是否有把握。
+</p>
+
+<p>
+Agent 给的方案，如果不加分辨地接受，可能就把路线带偏了：轻则重复造轮子（今天我在 X 上看到有人重新发明了 protobuf），重则整个项目的逻辑都是错的，注定失败。
+</p>
+
+<p>
+充分的调查研究，意味着人不断从各种信源、外部知识、其他部门同事的输入中补齐认识，才不至于被 Agent 的信口开河诓骗。
+</p>
+</div>
+</div>
+<div id="outline-container-org394f2eb" class="outline-3">
+<h3 id="org394f2eb">4. 要有个活地图：人必须掌握系统全局</h3>
+<div class="outline-text-3" id="text-org394f2eb">
+<p>
+这可能是对人类指挥者最重要的一条，也是责任的最基本要求。Agent 编程到一定规模之后，人已经很难完全理解 Agent 写出来的代码，这实际上就是指挥员正在丢失自己的活地图。
+</p>
+
+<p>
+但师长并不需要知道每个士兵的位置，技术指挥员也不需要记住每个函数的实现。人需要掌握的是：系统架构如何运转、项目进度处于什么状态、方案的风险与决策产生的债务、问题的核心约束、模块与接口如何划分、复杂度与灵活性被安排在了哪里。具体的代码、算法细节和局部实现，交给 Agent 完成。
+</p>
+
+<p>
+这意味着，架构文档、接口契约、工程状态文档，首先是写给人看的，用来维持人自身的指挥能力，而不是写给 Agent 看的。这是一个很重要的视角转换。
+</p>
+</div>
+</div>
+<div id="outline-container-orgb9ba163" class="outline-3">
+<h3 id="orgb9ba163">5. 要把各方面的问题想够想透：人负责主要矛盾，并消灭坏味道</h3>
+<div class="outline-text-3" id="text-orgb9ba163">
+<p>
+Agent 可以帮你穷举技术方案、分析边界条件、发现潜在问题，但哪些问题重要，最终必须由人决定。指挥员不必亲自解决所有问题，却必须确保重大问题都被提出、讨论和处理。
+</p>
+
+<p>
+比如设计一个系统，你不必亲自设计每张数据库表，但必须想清楚系统的职责边界、状态一致性、故障恢复、扩展方向，以及哪些设计决策是不可逆的。
+</p>
+
+<p>
+Agent 负责扩大思考的广度，但人必须能回答其中的每一个问题。如果某一轮 Agent 的回答让你开始看不懂，就要停下来问清楚；如果回答开始模糊、相互矛盾，或者说的都是人看不懂的东西，说明它自己也没理解这个问题，这就是坏味道。
+</p>
+
+<p>
+带着这种坏味道继续往下走，项目很快会失控。所以人必须负责捕捉这些模棱两可，及时给出正确的认识，纠正 Agent 跑偏的路线。
+</p>
+</div>
+</div>
+<div id="outline-container-org77f8d11" class="outline-3">
+<h3 id="org77f8d11">6. 要及时下决心：不要把决策责任推给 Agent</h3>
+<div class="outline-text-3" id="text-org77f8d11">
+<p>
+很多时候，人会让 Agent 反复分析方案：一个模型提方案，另一个模型 review，改完再 review，理论上可以无限持续下去。
+</p>
+
+<p>
+但工程中的很多决策，并不存在一个靠更多推理就能得到的唯一正确答案，而是需要在成本、风险、时间和未来发展之间做取舍。指挥员应该承担这种取舍的责任，选出最好的 trade-off。
+</p>
+
+<p>
+信息基本充分、风险可以控制时，就及时定下方案、组织执行，通过实践获取新的信息。不能把 Agent 的推理能力当成逃避决策责任的工具。
+</p>
+</div>
+</div>
+<div id="outline-container-org4b2093d" class="outline-3">
+<h3 id="org4b2093d">7/8/9. 建立稳定的指挥体系和纪律作风：持续维护 Agent 的技能与工作流</h3>
+<div class="outline-text-3" id="text-org4b2093d">
+<p>
+这不意味着一定要搭复杂的 Multi-Agent 系统，而是 Agent 必须有一套清晰的工作方法和工程纪律。
+</p>
+
+<p>
+这套纪律能否维持，很大程度上取决于使用者自己是否坚持。人负责维持整个指挥体系的一致性，必须长期、周期性地维护 Agent 的工作流和 skill，确保它的纪律不腐化，并与项目目标和分工保持一致。
+</p>
+
+<p>
+另一方面，这些纪律首先是用来约束人的，其次才是用来约束 Agent 的。人不能只关心当前任务能不能完成，还要关心整个工程体系能不能持续提高生产能力。每次出现重大失败，都值得问一句：这是一次偶然的执行错误，还是指挥体系本身有缺陷？
+</p>
+
+<p>
+如果是后者，就要建设新的基础设施、修改工程规范、完善测试机制、沉淀 skill，或者调整任务分解方式。这些事不能完全交给 Agent 自行决定，因为它们涉及整个项目的价值取向和长期发展方向。
+</p>
+
+<p>
+人不仅负责指挥当前的工程活动，也负责建设未来的工程生产能力。
+</p>
+
+<p>
+九条读下来，核心只有一句：开发者不再需要写每一行代码，但承担的责任没有变，只是多了一种能力，即在不完全掌握实现细节的情况下，组织复杂的工程生产活动。
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-org6ed4cda" class="outline-2">
+<h2 id="org6ed4cda">为什么是师长</h2>
+<div class="outline-text-2" id="text-org6ed4cda">
+<p>
+那么，Agent 使用者为什么恰好处在师长这个位置？
+</p>
+
+<p>
+师长是校级指挥官：可以不上一线参与战斗，但必须为战斗结果负责；在一场战争中，他代表一个方面的实际职能。作为职能负责人，他既要有足够深的专业理解，判断得出下属执行得对不对，又要有足够强的组织能力，让下属承担大量具体工作。
+</p>
+
+<p>
+这两个条件，正好对应今天的 Agent 使用者：执行可以交出去，判断和组织不能。
+</p>
+
+<p>
+再往下一级的连长，负责直接的一线战斗指挥，这部分工作，orchestrator agent 已经做得不错了。真正还没有被 Agent 接住的，是师长这一层。
+</p>
+</div>
+</div>
+<div id="outline-container-org24eef6b" class="outline-2">
+<h2 id="org24eef6b">职业分工与责任分工</h2>
+<div class="outline-text-2" id="text-org24eef6b">
+<p>
+刚有 Agent 参与工作时，我们曾试图创造超级个体：一个人用 AI 的各种 skill 补齐多种职业技能，凭超强的能动性打造跨职能角色，甚至一人公司。这几乎是每家公司有了 AI 之后都会考虑的组织形态问题。
+</p>
+
+<p>
+但我的看法是，职业分工的根本依据不是生产能力，而是有限的注意力、持续的责任归属，以及由此产生的专业认知积累。过去这三者与技能分工高度重合，以至于我们经常把技能分工误认为职业分工本身。AI 把技能与职业解耦之后，技能变得可流动了，职业分工会因此被抹平吗？
+</p>
+
+<p>
+我认为不会。职业的本质是职能责任，而不是技能。技能只是“这个人能更好地承担这份责任”的条件之一；知识结构、认知水平、职业素养、个体注意力、团队协作能力，同样在其中起作用。
+</p>
+
+<p>
+以一个软件项目为例，其中有几个不同的角色：
+</p>
+<ul class="org-ul">
+<li>算法：负责推荐与决策机制，以策略有效性、模型效果为目标</li>
+<li>数据：负责数据资产与生产链路，以数据的准确性、完备性、可解释性为目标</li>
+<li>开发：负责软件工程系统，以可维护性、可靠性、迭代效率为目标</li>
+<li>产品：负责用户与产品的交互关系，以用户价值、体验、商业收益为目标</li>
+<li>测试：负责产品质量与风险体系，以缺陷控制、风险覆盖、可测试性为目标</li>
+</ul>
+
+<p>
+每一个角色都可以借助 AI 达到资深水平，但它们的目标不同，有时甚至彼此冲突，因此对它们的价值评判无法形成唯一标准。
+</p>
+
+<p>
+试想，一位产品经理带着超级 Agent 做出了精妙的产品设计，用户反馈和商业价值都不错；同时他用 Agent 写出的代码可维护性很高、稳定性极强，还做出了领先的算法模型，发了不少论文。我们该如何评价他？答案首先是用户体验和商业价值，那是他的职能所在。于是他的注意力会长期优先放在产品设计上，以获取进一步的正反馈，职能责任随之不断加强。
+</p>
+
+<p>
+反过来，一个产品经理可以用 Agent 跑数据、形成报告，但他同时要为数据的准确性和口径负责，所以他天然倾向于把这件事交给数据分析师，那是后者的职责。有了 Agent，数据分析师接这类任务的成本比以前低，也更乐意多接一些，他的职业责任也因此增强。
+</p>
+
+<p>
+不过，这些责任可以在一次交付上暂时统一：用 AI 做出商业、体验、工程、算法都完美的产品，是可能的。但在长期迭代中，人总会倾向于承担与自己职业责任最接近的那一部分。也就是说 <b>执行任务是离散的，承担责任是连续的。</b> 何况不同责任之间往往存在结构性矛盾，对整体项目而言，这是一个多目标相互约束的优化问题。
+</p>
+
+<p>
+当然可以问：能不能合并职能责任？比如算法和数据合并、开发和测试合并。当然可以，小团队里一人承担多种责任。但随着系统复杂度上升、优化空间扩大、反馈链路增多，责任就有了重新分化的动力：只要有一件事需要持续投入注意力和生产力去迭代，它就会长出一块责任范围；而只要这份工作量超过一个人的覆盖能力，它就一定会被拆到两个人身上，而且一定是拆成两个完整的角色，而不是把“算法+数据”对半劈给两个独立的人。职位就是这样完成分化的。
+</p>
+
+<p>
+职业边界来自责任边界，而不是技能分化，Agent 也改变不了这一点。这种分化还会进一步加深职业深度，让分工自我确认。我认为这是一种由责任驱动的认知专业化。
+</p>
+
+<p>
+事实上，随着 AI 越来越强，一个产品的可优化维度可能更多、空间更大，长出新的职能责任也很有可能。过去做 GUI 产品，设计、产品、开发、测试就够了；后来出现算法推荐型产品，就需要专门的算法和数据岗位；到了 AI 产品时代，我们又需要 Agent 工程师、语音视频方向的工程师。
+</p>
+</div>
+</div>
+<div id="outline-container-orgb48a104" class="outline-2">
+<h2 id="orgb48a104">过早成为军长是危险的</h2>
+<div class="outline-text-2" id="text-orgb48a104">
+<p>
+军长与师长的区别，在于军长可以把完整的下级指挥责任委托给师长，而不只是把执行任务交给下属。而当前的人与 Agent 之间，还不存在这种成熟的责任委托关系。
+</p>
+
+<p>
+所以我认为，过早地把自己放在军长的位置上，是当前很多 AI Native 组织设计里容易出现的误区。大家倾向于把自己想象成一个 CEO，下面有产品 Agent、开发 Agent、测试 Agent、运营 Agent，自己只需要提出商业目标。
+</p>
+
+<p>
+但如果没有人真正承担中间层的专业责任，组织就会进入一种奇怪的状态：有人制定目标，有大量智能体执行任务，却没有人持续经营具体系统。这是指挥层级的空心化。Agent 产出了大量看似合格的交付物，却没有任何主体为这些系统的长期演化负责。
+</p>
+
+<p>
+最近 X 上有很多讨论，都在反思过去那种给多个 Agent 固定角色、拼成一家公司的 Multi-Agent 协作方式，认为这条路可能走错了。
+</p>
+
+<p>
+人类组织需要责任分工，Agent 未必需要职业分工。人类公司的产品经理、开发工程师、测试工程师之所以是不同的人，是因为他们是独立的责任主体，有各自长期维护的目标、经验积累和决策权限。
+</p>
+
+<p>
+给三个 Agent 分别写上这几个头衔的 System Prompt，并不能让它们获得这些属性。这只是把职业分工的外在形式，当成了职业分工的内在机制。
+</p>
+
+<p>
+7 月的一篇<a href="https://arxiv.org/abs/2607.25446">论文</a>甚至通过消融实验发现，责任设定只有真正改变了产物的流转和审核路径，才会影响执行结果。过去的多 Agent 方案混淆了责任、角色、技能和代理之间的关系，把因技能而妥协的职业划分搬到 LLM 上，反而产生了额外的浪费。
+</p>
+
+<p>
+Agent 之间更适合通过技能和记忆共享任务状态，动态组合来完成复杂任务。这正好对应军队中“Task Organization”的概念：为了某个具体目标，根据能力和资源临时编组，任务结束再重新配置。Agent 是这种模式，而不是某种“固定角色”。
+</p>
+
+<p>
+固定角色必须依附于某个责任主体，就像师团建制最终落在具体的师长身上。除非某种固定职位的设计有明显收益，比如一个专用的日志处理 Agent，但在我看来，这种 Agent 直接叫“服务”更合适。
+</p>
+
+<p>
+一个开发工程师指挥十个 Agent，并不意味着他成了管理十名工程师的技术经理。他仍然是一名对工程系统负责的开发工程师，只是多了十个智能执行单元。他的生产能力扩大了，责任层级并没有自动上升。
+</p>
+
+<p>
+不要把人类社会的分工制度，错误地复制到机器智能的执行系统里。
+</p>
+</div>
+</div>
+<div id="outline-container-org7fd48a5" class="outline-2">
+<h2 id="org7fd48a5">总结</h2>
+<div class="outline-text-2" id="text-org7fd48a5">
+<p>
+2026 年就要过去了。回到文章开头的问题：当 Agent 承担了几乎所有的执行，人该如何既用好这份效率，又不让它失控？
+</p>
+
+<p>
+我想给出的命题是：AI 时代的组织瓶颈，可能正从“生产能力不足”转变为“责任承担能力不足”。如何当好一名 Agent 师长，本质上就是学习如何在执行能力急剧扩张的情况下，仍然保持对自己责任领域的有效控制。
+</p>
+
+<p>
+一年前，我们讨论的是要不要让 Agent 写代码；一年后，要讨论的是能不能为 Agent 写出的代码负责。说到底，当好一名师长，不是学会指挥更多的 Agent，而是让自己始终配得上这份指挥权。
+</p>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+
+
+<p class="author">作者：<a href="https://x.com/gsj987" target="_blank" rel="noopener noreferrer">gsj987</a></p>
+<p class="date">发布时间：2026-12-13 Sun 10:38</p>
+<p class="license">许可协议：<a href="https://www.creativecommons.org/licenses/by-nc/4.0/deed.zh-hans">CC BY-NC 4.0</a></p>
+<div class="comments">
+  <h2>评论</h2>
+  <script src="https://utteranc.es/client.js"
+          repo="gsj987/gsj987.github.io"
+          issue-term="pathname"
+          theme="preferred-color-scheme"
+          crossorigin="anonymous"
+          async>
+  </script>
+</div>
+
+<link rel="stylesheet" href="https://unpkg.com/@highlightjs/cdn-assets@11.9.0/styles/default.min.css" />
+<link rel="stylesheet" href="https://unpkg.com/@highlightjs/cdn-assets@11.9.0/styles/dark.min.css" media="(prefers-color-scheme: dark)" />
+<script src="https://unpkg.com/@highlightjs/cdn-assets@11.9.0/highlight.min.js"></script>
+<script src="https://unpkg.com/@highlightjs/cdn-assets@11.9.0/languages/powershell.min.js"></script>
+<script src="https://unpkg.com/@highlightjs/cdn-assets@11.9.0/languages/lisp.min.js"></script>
+<script>hljs.highlightAll();</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C71VVP1YSV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-C71VVP1YSV');
+</script>
+</div>
+<script src="/assets/dynamic-toc.js" defer></script>
+</body>
+</html>
