@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>阅读笔记 - 2026-12-27</title>
+<meta name="author" content="gsj987" />
+<meta name="generator" content="Org Mode" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap"/>
+  <link rel="stylesheet" href="/assets/style.css" type="text/css"/>
+<!-- og:start -->
+<meta property="og:type" content="article" />
+<meta property="og:title" content="阅读笔记 - 2026-12-27" />
+<meta property="og:description" content="2026-12-27 阅读笔记，共 7 篇" />
+<meta property="og:url" content="https://gsj987.github.io/reading-notes/readings-2026-12-27.html" />
+<meta property="og:site_name" content="gsj987的博客" />
+<meta property="og:image" content="https://gsj987.github.io/assets/og-square.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="1200" />
+<meta property="og:image:alt" content="gsj987的博客" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="article:published_time" content="2026-12-27" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="阅读笔记 - 2026-12-27" />
+<meta name="twitter:description" content="2026-12-27 阅读笔记，共 7 篇" />
+<meta name="twitter:image" content="https://gsj987.github.io/assets/og-wide.png" />
+<meta name="twitter:image:width" content="1200" />
+<meta name="twitter:image:height" content="630" />
+<meta name="twitter:site" content="@gsj987" />
+<meta name="twitter:creator" content="@gsj987" />
+<link rel="canonical" href="https://gsj987.github.io/reading-notes/readings-2026-12-27.html" />
+<meta name="description" content="2026-12-27 阅读笔记，共 7 篇" />
+<!-- og:end -->
+
+</head>
+<body class="page-reading-notes-detail">
+<div id="preamble" class="status">
+
+<div class="ally-nav">
+  <a href="#content">跳到主要内容</a>
+</div>
+ <nav>
+  <ul>
+    <li><a href="/index.html">首页</a></li>
+    <li><a aria-current="page" href="/reading-notes/index.html">阅读笔记</a></li>
+    <li><a href="/about.html">关于</a></li>
+    <li><a href="/rss.xml">订阅 RSS</a></li>
+    <li><a href="https://github.com/gsj987/">GitHub</a></li>
+  </ul>
+</nav>
+</div>
+<section id="content" class="content">
+<h1 class="title">阅读笔记 - 2026-12-27</h1>
+<div id="outline-container-org5e602f0" class="outline-2">
+<h2 id="org5e602f0"><span id="read-item-1" class="read-anchor" aria-hidden="true"></span> meng shao：单元测试已死，也没关系：测试老兵亲手告别 TDD，AI 时代真正该留 E2E、契约测试与安全发布 开源测试框架 Kaspresso 核心作者、MarathonLabs 联…</h2>
+<div class="outline-text-2" id="text-org5e602f0">
+<p class="read-link"><a href="https://x.com/shao__meng/status/2136343510055793020" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：x.com">原文（x.com）</a></p>
+</div>
+<div id="outline-container-orgf66aabb" class="outline-3">
+<h3 id="orgf66aabb">要点</h3>
+<div class="outline-text-3" id="text-orgf66aabb">
+<ul class="org-ul">
+<li>传统人 tdd 或者测试方法是面向人类开发的，现在 ai 开发的代码效率高 bug 少，强行用测试覆盖只会导致因需求理解偏差而错误的实现被焊死在测试里</li>
+<li>现在真正有用的是 e2e 测试，也就是从使用者视角看的测试用例，还有契约型的集成测试，确定的是模块间的边界。</li>
+<li>还可以加上安全发布机制，把开关和监控做全，线上有问题直接关闭和报警。</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgc70fadc" class="outline-3">
+<h3 id="orgc70fadc">我的观点</h3>
+<div class="outline-text-3" id="text-orgc70fadc">
+<p>
+现在 ai 开发确实代码正确性完全可以由 ai 来自己确保，人对需求的理解才是最致命的。怎么快速获得用户反馈，怎么验证产品逻辑正确性，可能更重要。
+</p>
+
+<p>
+之前就看网上有一套实践方法就是，按某个测试被测出错误的比例排序，从来没有被测到有问题的就直接删，基本也没有错过。
+</p>
+
+<p>
+也有另外的网友表示，他只做核心模块的单元测试， e2e 测试和面向用户手册的截图测试（流程走查），认为这个也是能解决问题的。最重要的是，这些测试的核心部分都不用 ai 而是手搓的。
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-org63bccce" class="outline-2">
+<h2 id="org63bccce"><span id="read-item-2" class="read-anchor" aria-hidden="true"></span> ShiJie Xie：MiniMax Code Bunny 的系统架构图 如何基于事件驱动设计一个 always-on 的 harness 系统? 如何协调派发任务 Agent 并核对? 如…</h2>
+<div class="outline-text-2" id="text-org63bccce">
+<p class="read-link"><a href="https://x.com/Shijie_MiniMax/status/2136271293553197533/photo/1" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：x.com">原文（x.com）</a></p>
+</div>
+<div id="outline-container-orgf39ec97" class="outline-3">
+<h3 id="orgf39ec97">要点</h3>
+<div class="outline-text-3" id="text-orgf39ec97">
+<ul class="org-ul">
+<li>minimax code bunny 是一个 always on 的 agent 指挥器，他能与用户单一方式沟通，但把任务拆解和发放给不同的其他 agent ，并在任务有完成后，判断任务状态，是自己能理解消化，还是需要通知人来介入</li>
+<li>设计了一整套的系统，并认为这是 always on 的范式</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orge5847c6" class="outline-3">
+<h3 id="orge5847c6">我的观点</h3>
+<div class="outline-text-3" id="text-orge5847c6">
+<p>
+我看来这就是一个复杂版的 openclaw ，概念上没有太大区别，但是在细节上做了更多的工程控制。
+</p>
+
+<p>
+但这类产品最大的问题其实是， agent 凭什么能帮我做决定，他的 skill 和能力，对意图的理解都是正确的吗？他的执行过程会符合我原本的设想吗？如果 skill 和 agent 本身就有问题，他会自己修吗？真正重要的不是这些工作台，而是他们背后的 skill 和 agent 是不是真的这么可靠。
+</p>
+
+<p>
+这是一个工程自指问题，就像我以前说的那样。当然随着模型越来越智能， harness 设计越来越精巧，我们可以相信以后各种大陆货的 skill 的成功率也能做到可控的状态，但问题是他是否是一个足够泛化能解决业务上问题的？
+</p>
+
+<p>
+这其实反映另一个问题，就是现在所有这类工程实践都有他的生命周期，这个周期长则一年，短则一代模型几个月，就会被模型升级解决。如果这类问题的解决方案没办法在几个月内落地，那就不用看了。
+</p>
+
+<p>
+也许我们再睡个半年，就会有下一个 bunny next 一样的东西出来，把一切问题都能轻飘飘的解决了，我们到时候直接用，也行？
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-orgf6de899" class="outline-2">
+<h2 id="orgf6de899"><span id="read-item-3" class="read-anchor" aria-hidden="true"></span> Zen | todos.dev：Claude Code 之父把开发迁进了Projects，不用 Claude 桌面端也可以实现</h2>
+<div class="outline-text-2" id="text-orgf6de899">
+<p class="read-link"><a href="https://x.com/supezen/status/2136099531460895022" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：x.com">原文（x.com）</a></p>
+</div>
+<div id="outline-container-org6789382" class="outline-3">
+<h3 id="org6789382">要点</h3>
+<div class="outline-text-3" id="text-org6789382">
+<ul class="org-ul">
+<li>又一个以总管为核心的工作台设施，和 claude code 作者的观点一样，就是由单一会话来完成任务分配，可以有效管理精力。</li>
+<li>也有人评论，实际的打工人都有各自的团队，上下文都分散在别的地方， 这种 agent 模式未必能适合他们。作者自己也承认，非技术类型的工作台产品很少。</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org73690a8" class="outline-3">
+<h3 id="org73690a8">我的观点</h3>
+<div class="outline-text-3" id="text-org73690a8">
+<p>
+还是上面的论调，我认为 code agent 就是终态，无非就是在上面雕花，但都不是可以持续的项目。
+</p>
+
+<p>
+也许这又是另一个苦涩的教训：这类产品的核心功能，可能恰恰建立在基础模型暂时存在的缺陷之上。
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-org465ebd3" class="outline-2">
+<h2 id="org465ebd3"><span id="read-item-4" class="read-anchor" aria-hidden="true"></span> 为什么 Agent 需要持久化运行环境，从 Fly.io Sprites 说起 | gaocegege</h2>
+<div class="outline-text-2" id="text-org465ebd3">
+<p class="read-link"><a href="https://gaocegege.com/Blog/genai/fly-sprites" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：gaocegege.com">原文（gaocegege.com）</a></p>
+</div>
+<div id="outline-container-orgb7dfec0" class="outline-3">
+<h3 id="orgb7dfec0">要点</h3>
+<div class="outline-text-3" id="text-orgb7dfec0">
+<ul class="org-ul">
+<li>很有意思的项目， sprites 2.0 提供一台可以以 1-2 秒内就启动的虚拟环境，用来支持 code agent 进行问答、开发或对外提供服务</li>
+<li>他和普通虚拟机一样可以快速回滚到某一个快照，也可以在休眠时极度降低费用</li>
+<li>大部分时候他只用算运行时费用，在休眠时每 GB 每月是 0.05 刀</li>
+<li>文章介绍了里面的一些细节，比如宿主的管理和存储的管理，都是实现高效启动和低价存储的关键</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org86a464c" class="outline-3">
+<h3 id="org86a464c">我的观点</h3>
+<div class="outline-text-3" id="text-org86a464c">
+<p>
+非常适合做 ai harness 的沙箱方案，例子中他也给了项目作者自己跑项目的例子，适合运行一些低频但需要远程连接保持 always on 的服务
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-org3a82f36" class="outline-2">
+<h2 id="org3a82f36"><span id="read-item-5" class="read-anchor" aria-hidden="true"></span> Ling：Google 造了 Harness²，TypeSafe 造了 Jev。两者合在一起，修好你的智能体循环</h2>
+<div class="outline-text-2" id="text-org3a82f36">
+<p class="read-link"><a href="https://x.com/savvy_luvvvv/status/2132087089659314192" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：x.com">原文（x.com）</a></p>
+</div>
+<div id="outline-container-org6836a74" class="outline-3">
+<h3 id="org6836a74">要点</h3>
+<div class="outline-text-3" id="text-org6836a74">
+<ul class="org-ul">
+<li>google 的 harness<sup>2</sup> 是一套模块化的 harness 方案，并且支持自己对自己调整实现自举</li>
+<li>作者在让 harness 做决策的过程，比如选择文件，确定是否相关，判定是否修改正确等方面，使用了 jev 做替代，实现了价格降低和速度加快，并在多种不同任务上提高了指标水平。</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgf62f1a2" class="outline-3">
+<h3 id="orgf62f1a2">我的观点</h3>
+<div class="outline-text-3" id="text-orgf62f1a2">
+<p>
+听上去是个好的想法，但代价是需要自己定义这个 harness 的流程，与原厂方案比到底能提多少速度和准确率？这里是否还有其他 tradeoff ？
+</p>
+
+<p>
+下面的评论里也说这其实有点 loop harness 的感觉，就是通过某个评估方向让 harness 自己优化自己的方式。
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-org55b90fc" class="outline-2">
+<h2 id="org55b90fc"><span id="read-item-6" class="read-anchor" aria-hidden="true"></span> Katelyn Lesse：The new set of problems for engineers to solve</h2>
+<div class="outline-text-2" id="text-org55b90fc">
+<p class="read-link"><a href="https://x.com/katelyn_lesse/status/2114542280535318557" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：x.com">原文（x.com）</a></p>
+</div>
+<div id="outline-container-org5c629f8" class="outline-3">
+<h3 id="org5c629f8">要点</h3>
+<div class="outline-text-3" id="text-org5c629f8">
+<ul class="org-ul">
+<li>软件工程师们在 ai 时代还有很多事情要做，特别是 infra 层面，传统的 infra 都是为传统软件工程打造，而 ai 时代需要有新的打算</li>
+<li>k8s这样的设施需要升级，他原本为无状态微服务而设计，而 agent 都是有状态的，需要全新的集群和编排设施</li>
+<li>身份控制和访问授权，怎么让被调用服务知道调用者是 agent ，以及这个 agent 是否有真人级别的授权，都是原来不存在的问题</li>
+<li>安全与隔离，怎么样在多 agent 系统中或一个 agent 的多轮会话中做安全机制，避免一个有毒的提示词或 agent 调用蔓延到整个集群中</li>
+<li>监控和停机，怎么样把握 agent 正在进行的任务，对他们有效监控和跟踪，并在有问题之初就立即掐断</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org34c5c43" class="outline-3">
+<h3 id="org34c5c43">我的观点</h3>
+<div class="outline-text-3" id="text-org34c5c43">
+<p>
+确实是需要考虑的问题，现在 agent 应用越来越广泛，以 agent 为核心的应用已经开始铺开，但 agent infra 还没准备好，这里有很多需要投入的工作。
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-org77ca81a" class="outline-2">
+<h2 id="org77ca81a"><span id="read-item-7" class="read-anchor" aria-hidden="true"></span> 数字生命卡兹克：折腾了整整1年，毫无保留地分享一下我这套Agent自动化系统。</h2>
+<div class="outline-text-2" id="text-org77ca81a">
+<p class="read-link"><a href="https://x.com/Khazix0918/status/2117054043868860521" target="_blank" rel="noopener noreferrer" aria-label="打开原文（新窗口）：x.com">原文（x.com）</a></p>
+</div>
+<div id="outline-container-orgc4eb7d3" class="outline-3">
+<h3 id="orgc4eb7d3">要点</h3>
+<div class="outline-text-3" id="text-orgc4eb7d3">
+<ul class="org-ul">
+<li>传统 agent 的使用是聊天式的，但作者认为 agent 应该尽可能自己闭环任务，用各种信号主动触发，而人的作用是做最重要的决策</li>
+<li>作者的主要方案是一个自动化中台，靠接入各种外部输入的事件，形成执行任务，并判断下一步流程。他会有各种自动化的输入，包括微信聊天，浏览器记录等。进入后会对事件做判断，录入记录，或者是进入处理，或者找用户细化</li>
+<li>作者的 agent 执行器是多个 agent 选择，使用一套 skill 体系，决定怎么生成结果或做下一步决策，并保存会话到同一个地方</li>
+<li>ci中台就是把执行好的代码放到 ci 处，然后持续合并代码并检查质量，自动发布。其中最重要的是 agent 自动审查。</li>
+<li>最后是在 im 上集中一处做 ai 任务的批阅处理</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org1b74198" class="outline-3">
+<h3 id="org1b74198">我的观点</h3>
+<div class="outline-text-3" id="text-org1b74198">
+<p>
+另一个 agent 的总管家方案，但这个作者有一套自己的方法论分享。
+</p>
+
+<p>
+这中间有很多实际的分享，特别是 skill, 审核，流程处理方面，看的出来作者是很务实的，有大量投入的。
+</p>
+
+<p>
+但这里的问题是，作者是一个个人工作者，他完全可以把自己的一切交给 ai ，以及自己完全可以不丢上下文。但实际的工作者无法有这样的条件。
+</p>
+
+<p>
+另一方面是作者的项目也大多是个人项目，真正的项目允许我们这样批量生产 ai slop 或者在线验证某个功能的正确性吗？或者说，我们真有这么多问题要解决，这么大量的代码量需要投入生产吗？
+</p>
+
+<p>
+现在所有的 ai agent 项目可能都首先要回答的问题。
+</p>
+</div>
+</div>
+</div>
+</section>
+<div id="postamble" class="status">
+<div class="comments">
+  <h2>评论</h2>
+  <script src="https://utteranc.es/client.js"
+          repo="gsj987/gsj987.github.io"
+          issue-term="pathname"
+          theme="preferred-color-scheme"
+          crossorigin="anonymous"
+          async>
+  </script>
+</div>
+
+<p class="copyright">© [2019-2026] [<a href="https://x.com/gsj987" target="_blank" rel="noopener noreferrer">gsj987</a>]</p>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C71VVP1YSV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-C71VVP1YSV');
+</script>
+</div>
+</body>
+</html>
